@@ -1,4 +1,4 @@
-## # Hi, I'm Yashasvi Agarwal
+## Hi, I'm Yashasvi Agarwal
 
 I am a Computer Science student at Binghamton University interested in data engineering, applied AI, healthcare analytics, and real-world data systems.
 
